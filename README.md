@@ -46,23 +46,13 @@ Level Up is a Windows Forms (.NET Framework 4.8, C# 7.3) desktop application for
 
 
 
-\## Team Members
 
 
+\### Team Work ###
 
-This project was developed as a collaborative group project by:
-
-
-
-1\. \*\*Naitik Mondol\*\*
-
-2\. \*\*Tasnuva Rahannum\*\*
-
-3\. \*\*Israt Jahan Dristy\*\*
-
-
-
-All team members contributed to the development of the Level Up Game Library Management System.
+1. Tasnuva Rahannum
+2. Naitik Mondol
+3. Israt Jahan Dristy
 
 
 
