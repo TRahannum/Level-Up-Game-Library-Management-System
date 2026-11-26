@@ -4,44 +4,70 @@ Level Up is a Windows Forms (.NET Framework 4.8, C# 7.3) desktop application for
 
 ## Features
 
-- **User Registration & Login**
-  - Register with name, username, email, password, gender, and date of birth
-  - Secure login for users and admins
+* **User Registration \& Login**
 
-- **Dashboard**
-  - Central navigation for account, library, store, and settings
+  * Register with name, username, email, password, gender, and date of birth
+  * Secure login for users and admins
+* **Dashboard**
 
-- **Account Management**
-  - View and update profile details (name, email, password)
-  - View owned games count
+  * Central navigation for account, library, store, and settings
+* **Account Management**
 
-- **Game Store**
-  - Browse available games with images, descriptions, and prices
-  - Purchase games and add them to your library
+  * View and update profile details (name, email, password)
+  * View owned games count
+* **Game Store**
 
-- **Game Library**
-  - View, play (placeholder), and remove owned games
+  * Browse available games with images, descriptions, and prices
+  * Purchase games and add them to your library
+* **Game Library**
 
-- **Admin Panel**
-  - Add new games with images, descriptions, and prices(BDT)
+  * View, play (placeholder), and remove owned games
+* **Admin Panel**
+
+  * Add new games with images, descriptions, and prices(BDT)
 
 ## Technologies
 
-- C# 7.3
-- .NET Framework 4.8
-- Windows Forms
-- SQL Server (LocalDB or SQLExpress)
-- ADO.NET for database access
+* C# 7.3
+* .NET Framework 4.8
+* Windows Forms
+* SQL Server (LocalDB or SQLExpress)
+* ADO.NET for database access
 
 ## Getting Started
 
 ### Prerequisites
 
-- Visual Studio 2022 or later
-- SQL Server (LocalDB or SQLExpress)
-- .NET Framework 4.8
+* Visual Studio 2022 or later
+* SQL Server (LocalDB or SQLExpress)
+* .NET Framework 4.8
+
+
+
+
+
+\## Team Members
+
+
+
+This project was developed as a collaborative group project by:
+
+
+
+1\. \*\*Naitik Mondol\*\*
+
+2\. \*\*Tasnuva Rahannum\*\*
+
+3\. \*\*Israt Jahan Dristy\*\*
+
+
+
+All team members contributed to the development of the Level Up Game Library Management System.
+
+
 
 ### Setup
 
 1. **Clone the repository:**
 https://github.com/Naitik-98/Level-Up.git
+
